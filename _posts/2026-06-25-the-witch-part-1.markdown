@@ -2,7 +2,7 @@
 title: "La bruja, parte 1: La subversión"
 date: 2026-06-25 10:40:00 +0200
 categories: [Peliculas, Thriller] # SOLO PONER 1 SUBCATEGORÍA Y PARA LAS SERIES PONER UN CARACTER INVISIBLE, COPIALO DE ENTRE LOS PARÉNTESIS (ㅤ), AL FINAL DE LA SUBCATEGORÍA, POR EJEMPLO [Series, "Thrillerㅤ"]
-tags: ["la bruja parte 1", accion, thriller, intriga, "park hoon-jung"]
+tags: ["la bruja parte 1", acción, thriller, intriga, "park hoon-jung"]
 thumbnail: /assets/img/posts/la_bruja_parte_1_1.jpg
 # sello: true # PARA QUE SE VEA EL "SE LO RECOMIENDO", PONER EL TAG: recomendada
 ---
